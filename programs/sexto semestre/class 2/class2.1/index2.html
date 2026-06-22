@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portal de Comidas - Intermedio</title>
+  <link rel="stylesheet" href="styless2.css">
+</head>
+<body>
+  <!-- Header con id único -->
+  <header class="container site-header" id="site-header" role="banner">
+    <a class="logo" href="#">🍲 Sabores de Casa</a>
+
+    <!-- id único para demostrar selectores por id -->
+    <nav id="site-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#destacados">Destacados</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>0
+  </header>
+
+  <!-- Hero (sección destacada) -->
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="container hero__content">
+      <h1 id="hero-title">Comida casera, entregada con amor</h1>
+      <p>Encuentra platos tradicionales y modernos listos para ti.</p>
+      <a class="btn btn--primary" href="#destacados">Ver destacados</a>
+    </div>
+  </section>
+
+  <main>
+    <!-- CATEGORÍAS: grid -->
+    <section id="categorias" class="section container" aria-labelledby="cat-title">
+      <h2 id="cat-title">Categorías</h2>
+      <div class="grid grid--categories">
+        <article class="category">
+          <img src="https://cdn.colombia.com/sdi/2019/03/05/recetas-con-pasta-716227.jpg" alt="Plato de pasta" />
+          <h3>Pastas</h3>
+        </article>
+        <article class="category">
+          <img src="https://imag.bonviveur.com/presentacion-de-la-ensalada-de-aguacate.jpg" alt="Ensalada fresca" />
+          <h3>Ensaladas</h3>
+        </article>
+        <article class="category">
+          <img src="https://angelanavarro.co/wp-content/uploads/tiramisu.webp" alt="Postre" />
+          <h3>Postres</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- DESTACADOS: cards en Grid -->
+    <section id="destacados" class="section container" aria-labelledby="dest-title">
+      <h2 id="dest-title">Platos Destacados</h2>
+      <div class="grid grid--cards">
+        <article class="card">
+          <img src="https://www.mycolombianrecipes.com/wp-content/uploads/2009/05/arepa-rellena-de-queso-045.jpg" alt="Arepa con Queso" />
+          <div class="card__body">
+            <h3 class="card__title">Arepa con Queso</h3>
+            <p class="card__desc">Arepa dorada con queso fundido.</p>
+            <span class="badge">Popular</span>
+          </div>
+          <footer class="card__footer">
+            <!-- Ejemplo: color aplicado con variable -->
+            <span class="price" style="color: var(--primary);">$12.000</span>
+            <a class="btn btn--primary" href="#">Ordenar</a>
+          </footer>
+        </article>
+
+        <article class="card">
+          <img src="https://www.recetasnestle.com.ec/sites/default/files/srh_recipes/3964b77d9ff84585e562ad1bd1205e25.jpg" alt="Ajiaco" />
+          <div class="card__body">
+            <h3 class="card__title">Ajiaco</h3>
+            <p class="card__desc">Sopa tradicional con pollo y papa criolla.</p>
+            <span class="badge badge--accent">Clásico</span>
+          </div>
+          <footer class="card__footer">
+            <span class="price">$22.000</span>
+            <a class="btn btn--primary" href="#">Ordenar</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO / NEWSLETTER -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <h2>Contacto</h2>
+        <form class="contact-form" aria-label="Formulario de contacto">
+          <label for="email">Correo</label>
+          <input id="email" name="email" type="email" required placeholder="tu@correo.com">
+          <button class="btn btn--primary" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <small>© 2025 Sabores de Casa</small>
+      <nav aria-label="Redes sociales">
+        <ul class="social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

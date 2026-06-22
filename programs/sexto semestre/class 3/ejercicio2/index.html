@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio Comidas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🍲 Portal de Comidas</h1>
+
+  <!-- Formulario -->
+  <form id="form-plato">
+    <label for="plato">Escribe un plato nuevo:</label>
+    <input type="text" id="plato" placeholder="Ej: Arepa, Sushi..." required>
+    <button type="submit">Agregar plato</button>
+  </form>
+
+  <!-- Lista de platos -->
+  <h2>Platos disponibles</h2>
+  <ul id="lista-platos">
+    <li>🍕 Pizza</li>
+    <li>🍔 Hamburguesa</li>
+    <li>🥗 Ensalada</li>
+  </ul>
+
+  <!-- Mensaje dinámico -->
+  <p id="mensaje" class="oculto"></p>
+
+  <!-- Conexión a JS -->
+  <script src="app.js"></script>
+</body>
+</html>

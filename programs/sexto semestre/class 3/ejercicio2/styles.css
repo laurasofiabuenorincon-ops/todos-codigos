@@ -1,0 +1,71 @@
+/* ===== Estilos básicos ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f9fafb;
+    color: #222;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  h1 {
+    color: rgb(220, 38, 38);
+  }
+  
+  /* ===== Formulario ===== */
+  form {
+    margin-bottom: 1.5rem;
+  }
+  
+  input {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  button {
+    background: rgb(220, 38, 38);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    margin-left: 0.5rem;
+  }
+  
+  button:hover {
+    background: rgb(185, 28, 28);
+  }
+  
+  /* ===== Lista de platos ===== */
+  #lista-platos {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  #lista-platos li {
+    background: white;
+    padding: 0.6rem;
+    margin: 0.4rem 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 1.1rem;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+  }
+  
+  #lista-platos li:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* ===== Mensaje dinámico ===== */
+  .oculto {
+    display: none;
+  }
+  
+  #mensaje {
+    font-weight: bold;
+    margin-top: 1rem;
+  }

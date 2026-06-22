@@ -1,0 +1,2 @@
+minikube status --alsologtostderr
+minikube logs --file=minikube-logs.txt

@@ -1,0 +1,10 @@
+
+==> Audit <==
+┌─────────┬──────┬─────────┬──────┬─────────┬────────────┬──────────┐
+│ COMMAND │ ARGS │ PROFILE │ USER │ VERSION │ START TIME │ END TIME │
+└─────────┴──────┴─────────┴──────┴─────────┴────────────┴──────────┘
+
+
+==> Last Start <==
+Last start log file not found at /home/arena/.minikube/logs/lastStart.txt
+

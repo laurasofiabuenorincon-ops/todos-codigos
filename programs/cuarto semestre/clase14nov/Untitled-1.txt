@@ -1,0 +1,4 @@
+{
+    "NyanCat.backgroundColor": "transparent", // Nyan Cat area background color, default is transparent, it accepts any css color string.
+    "NyanCat.name": "bday" // what you want to show the name, default is bday
+}
